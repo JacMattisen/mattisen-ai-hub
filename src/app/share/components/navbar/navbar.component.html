@@ -1,0 +1,43 @@
+<header class="navbar">
+  <div class="navbar__container">
+    <a routerLink="/" class="navbar__brand">
+      <span class="navbar__logo-box"></span>
+      <div class="navbar__brand-text">
+        <strong>Mattisen</strong> <span>AI Hub</span>
+        <small>{{ navLabels[langService.currentLang()].badge }}</small>
+      </div>
+    </a>
+
+    <nav class="navbar__links">
+      <a
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        {{ navLabels[langService.currentLang()].home }}
+      </a>
+      <a routerLink="/solutions" routerLinkActive="active">
+        {{ navLabels[langService.currentLang()].solutions }}
+      </a>
+      <a routerLink="/demo" routerLinkActive="active">
+        {{ navLabels[langService.currentLang()].demo }}
+      </a>
+      <a routerLink="/contact" routerLinkActive="active">
+        {{ navLabels[langService.currentLang()].contact }}
+      </a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button
+        type="button"
+        class="lang-toggle"
+        (click)="langService.toggleLang()"
+        aria-label="Switch language between English and German"
+      >
+        <span [class.active]="langService.currentLang() === 'DE'">DE</span>
+        <span class="divider"></span>
+        <span [class.active]="langService.currentLang() === 'EN'">EN</span>
+      </button>
+    </div>
+  </div>
+</header>
