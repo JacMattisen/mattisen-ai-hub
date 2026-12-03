@@ -1,0 +1,20 @@
+<section class="hero-kpi">
+  <div class="hero-kpi_header">
+    <span class="hero__eyebrow">{{ content().eyebrow }}</span>
+    <h1>{{ content().title }}</h1>
+    <p>{{ content().subtitle }}</p>
+  </div>
+
+  <div class="hero-kpi__grid">
+    @for (item of content().metrics; track item.label) {
+      <article class="" kpi-card>
+        <div class="kpi-card__top">
+          <span class="kpi-card__value">{{ item.value }}</span>
+          <span class="kpi-card__badge">{{ item.trend }}</span>
+        </div>
+        <h2 class="kpi-card__label">{{ item.label }}</h2>
+        <p class="kpi-card__detail">{{ item.detail }}</p>
+      </article>
+    }
+  </div>
+</section>
