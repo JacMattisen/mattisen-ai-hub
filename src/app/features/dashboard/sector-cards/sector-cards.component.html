@@ -1,0 +1,30 @@
+<section class="sectors">
+  <div class="sectors__header">
+    <h2>{{ content().sectionTitle }}</h2>
+    <p>{{ content().sectionSubtitle }}</p>
+  </div>
+
+  <div class="sectors__grid">
+    @for (card of content().cards; track card.id) {
+      <article class="sector-card">
+        <span class="sector-card__badge">{{ card.badge }}</span>
+        <h3>{{ card.title }}</h3>
+        <p class="sector-card__desc">{{ card.description }}</p>
+
+        <ul class="sector-card__list">
+          @for (point of card.highlights; track point) {
+            <li>{{ point }}</li>
+          }
+        </ul>
+
+        <button
+          type="button"
+          class="sector-card__btn"
+          (click)="selectSector(card)"
+        >
+          {{ card.ctaLabel }}
+        </button>
+      </article>
+    }
+  </div>
+</section>
