@@ -1,0 +1,80 @@
+<div class="chat-widget">
+  @if (isOpen()) {
+    <section class="chat-window" arial-label="AI Assistant Chat">
+      <header class="chat-window__header">
+        <div>
+          <strong>{{ ui().headerTitle }}</strong>
+          <small> {{ ui().headerStatus }}</small>
+        </div>
+
+        <div class="chat-window__header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            (click)="chatService.startConversation()"
+            [title]="ui().restartTitle"
+          >
+            ↻
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn"
+            (click)="toggleChat()"
+            aria-label="Close chat"
+          >
+            ✕
+          </button>
+        </div>
+      </header>
+
+      <!-- Lista de Mensagens -->
+      <div class="chat-window__messages">
+        @for (msg of messages(); track msg.id) {
+          <div
+            class="chat-bubble"
+            [class.chat-bubble--user]="msg.sender === 'user'"
+            [class.chat-bubble--bot]="msg.sender === 'bot'"
+          >
+            {{ msg.text }}
+          </div>
+        }
+      </div>
+
+      <!-- Botões de Resposta Rápida-->
+      @if (options().length > 0) {
+        <div class="chat-window__options">
+          @for (opt of options(); track opt.nextNodeId + opt.label.DE) {
+            <button
+              type="button"
+              class="quick-reply-btn"
+              (click)="onSelectOption(opt)"
+            >
+              {{ opt.label[langService.currentLang()] }}
+            </button>
+          }
+        </div>
+      }
+
+      <form class="chat-window__input" (ngSubmit)="onSendMessage()">
+        <input
+          type="text"
+          name="draftMessage"
+          [ngModel]="draftMessage()"
+          (ngModelChange)="draftMessage.set($event)"
+          [placeholder]="ui().placeholder"
+          autocomplete="off"
+        />
+
+        <button type="submit" [disabled]="!draftMessage().trim()">
+          {{ ui().sendLabel }}
+        </button>
+      </form>
+    </section>
+  }
+
+  <button type="button" class="chat-launcher" (click)="toggleChat()">
+    <span class="chat-launcher__icon">💬</span>
+    <span>{{ ui().launcherLabel }}</span>
+  </button>
+</div>
