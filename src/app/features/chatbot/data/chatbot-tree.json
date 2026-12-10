@@ -1,0 +1,129 @@
+{
+  "startNodeId": "root",
+  "nodes": {
+    "root": {
+      "id": "root",
+      "message": {
+        "DE": "Willkommen beim Mattisen AI Hub! Welches Thema möchten Sie testen?",
+        "EN": "Welcome to Mattisen AI Hub! Which scenario would you like to explore?"
+      },
+      "options": [
+        {
+          "label": {
+            "DE": "Kommunen & Behörden (Bürgerservice)",
+            "EN": "Municipalities & Public Sector"
+          },
+          "nextNodeId": "public_sector"
+        },
+        {
+          "label": {
+            "DE": "Unternehmen & IT-Support (B2B)",
+            "EN": "Enterprises & IT Support (B2B)"
+          },
+          "nextNodeId": "enterprise_it"
+        },
+        {
+          "label": {
+            "DE": "Datenschutz & DSGVO",
+            "EN": "Privacy & GDPR Compliance"
+          },
+          "nextNodeId": "gdpr_info"
+        }
+      ]
+    },
+    "public_sector": {
+      "id": "public_sector",
+      "message": {
+        "DE": "Für Behörden führen wir Bürgerinnen und Bürger strukturiert durch Anliegen wie Wohnsitzanmeldung oder Terminbuchung.",
+        "EN": "For public agencies, we guide citizens step by step through requests such as address registration or appointments."
+      },
+      "options": [
+        {
+          "label": {
+            "DE": "Beispiel: Wohnsitzanmeldung",
+            "EN": "Example: Address Registration"
+          },
+          "nextNodeId": "anmeldung_flow"
+        },
+        {
+          "label": {
+            "DE": "Zurück zum Start",
+            "EN": "Back to start"
+          },
+          "nextNodeId": "root"
+        }
+      ]
+    },
+    "anmeldung_flow": {
+      "id": "anmeldung_flow",
+      "message": {
+        "DE": "Für die Wohnsitzanmeldung werden in der Regel Ausweisdokumente, Mietvertrag / Wohnungsgeberbestätigung und ein Termin benötigt.",
+        "EN": "Address registration typically requires ID documents, proof of residence (Wohnungsgeberbestätigung), and an appointment."
+      },
+      "options": [
+        {
+          "label": {
+            "DE": "Anderes Thema wählen",
+            "EN": "Choose another topic"
+          },
+          "nextNodeId": "root"
+        }
+      ]
+    },
+    "enterprise_it": {
+      "id": "enterprise_it",
+      "message": {
+        "DE": "Im B2B-Umfeld lösen wir wiederkehrende 1st-Level-Fragen zu VPN, Zugängen, Onboarding und internen Richtlinien.",
+        "EN": "In B2B environments, we resolve recurring 1st-level questions around VPN, access requests, onboarding, and policies."
+      },
+      "options": [
+        {
+          "label": {
+            "DE": "VPN-Verbindungsproblem prüfen",
+            "EN": "Check VPN connection issue"
+          },
+          "nextNodeId": "vpn_check"
+        },
+        {
+          "label": {
+            "DE": "Zurück zum Start",
+            "EN": "Back to start"
+          },
+          "nextNodeId": "root"
+        }
+      ]
+    },
+    "vpn_check": {
+      "id": "vpn_check",
+      "message": {
+        "DE": "Tipp 1: Prüfen Sie Ihre stabile Internetverbindung und 2FA-Freigabe. Falls das Problem bleibt, wird ein Ticket mit Gerätedaten vorbereitet.",
+        "EN": "Tip 1: Check your internet connection and 2FA approval. If it persists, a ticket draft with context is prepared."
+      },
+      "options": [
+        {
+          "label": {
+            "DE": "Zurück zum Start",
+            "EN": "Back to start"
+          },
+          "nextNodeId": "root"
+        }
+      ]
+    },
+    "gdpr_info": {
+      "id": "gdpr_info",
+      "message": {
+        "DE": "Alle Workflows sind auf Datenminimierung, transparente Nachvollziehbarkeit und Hosting in zertifizierten Rechenzentren ausgelegt.",
+        "EN": "All workflows are designed around data minimization, clear traceability, and hosting in certified data centers."
+      },
+      "options": [
+        {
+          "label": {
+            "DE": "Zurück zum Start",
+            "EN": "Back to start"
+          },
+          "nextNodeId": "root"
+        }
+      ]
+    }
+  }
+}
