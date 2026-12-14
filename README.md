@@ -1,6 +1,6 @@
 # Mattisen AI Hub
 
-A modern, bilingual (**DE / EN**) B2B & Public Sector AI Assistant showcase built with **Angular** and **TypeScript**. 
+A modern, bilingual (**DE / EN**) B2B & Public Sector AI Assistant showcase built with **Angular** and **TypeScript**.
 
 This project simulates a real-world enterprise portal demonstrating how conversational AI and decision-tree assistants can automate recurring inquiries for **municipalities (Kommunen & Behörden)** and **IT/HR enterprise teams** while maintaining GDPR (DSGVO) compliance.
 
@@ -11,16 +11,18 @@ This project simulates a real-world enterprise portal demonstrating how conversa
 - [x] **Scalable Architecture:** Clean separation of concerns using `core/`, `features/`, and `shared/` directories.
 - [x] **Reactive Bilingual UI (DE / EN):** Instant language switching powered by **Angular Signals** (`signal()` and `computed()`).
 - [x] **B2B Impact Dashboard:** Responsive KPI cards highlighting automation metrics and support relief.
-- [ ] **Sector Showcase & Routing:** Dedicated views for Public Sector and Enterprise IT/HR use cases.
-- [ ] **Decision-Tree Chatbot Engine:** State management service with predefined JSON conversation flows and quick-reply options.
-- [ ] **Floating Chat Widget:** Interactive UI component with message history and simulated assistant responses.
+- [x] **Sector Showcase & Routing:** Dedicated target-sector cards for Public Sector and Enterprise IT/HR use cases with query parameter routing.
+- [x] **Decision-Tree Chatbot Engine:** RxJS (`BehaviorSubject`) state management with predefined bilingual JSON conversation flows.
+- [x] **Floating Chat Widget:** Interactive UI component with quick-reply buttons, message history, and `toSignal()` RxJS interop.
+- [ ] **Light / Dark Theme Switcher:** Reactive theme toggle using Angular Signals and CSS custom properties.
 
 ---
 
 ## Tech Stack & Concepts Applied
 
-- **Framework:** Angular (Standalone Components, Modern Control Flow `@for`)
-- **State & Reactivity:** Angular Signals (`signal()`, `computed()`) & Dependency Injection (`inject()`)
+- **Framework:** Angular (Standalone Components, Router, Modern Control Flow `@for` / `@if`)
+- **State & Reactivity:** Angular Signals (`signal()`, `computed()`, `effect()`), RxJS (`BehaviorSubject`), and `toSignal()` interop
+- **Dependency Injection:** Modern `inject()` function
 - **Language:** TypeScript (Strict Mode)
 - **Styling:** SCSS (Responsive CSS Grid & Flexbox, BEM-inspired naming)
 - **Workflow & Project Management:** GitHub Projects (Kanban Board), Issues with Acceptance Criteria, Feature Branches, Conventional Commits, and Pull Requests.
@@ -32,13 +34,18 @@ This project simulates a real-world enterprise portal demonstrating how conversa
 ```text
 src/app/
 ├── core/                  # Singleton services & shared data models
-│   ├── models/
 │   └── services/
 │       └── language.service.ts
 ├── features/              # Business domain modules
-│   ├── chatbot/           # Decision-tree logic & chat widget (upcoming)
-│   └── dashboard/         # KPI metrics & sector cards
-│       └── kpi-cards/
+│   ├── chatbot/           # Decision-tree logic & floating chat UI
+│   │   ├── chat-widget/
+│   │   ├── data/
+│   │   │   └── chatbot-tree.json
+│   │   └── services/
+│   │       └── chat.service.ts
+│   └── dashboard/         # KPI metrics & target-sector cards
+│       ├── kpi-cards/
+│       └── sector-cards/
 └── shared/                # Reusable UI components
     └── components/
         └── navbar/
@@ -65,6 +72,9 @@ Open http://localhost:4200/ in your browser.
 
 # Why I Built This Project
  As a Software Eng. / IT student based in Kiel, Germany, I started this project to deepen my hands-on skills in modern Angular and TypeScript while practicing agile team workflows (Kanban task breakdown, semantic commits, and code reviews via Pull Requests).
+
+ <img width="1580" height="896" alt="Captura de tela 2026-12-14 204836" src="https://github.com/user-attachments/assets/e37bb10f-e56b-444b-accc-c260a622d5dc" />
+
 
 # Author
 Jacqueline Mattisen
