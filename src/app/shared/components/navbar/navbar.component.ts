@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { LanguageService } from '../../../core/services/language.service';
+import { ThemeService } from '../../../core/services/theme.service';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
@@ -10,6 +11,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 })
 export class NavbarComponent {
   langService = inject(LanguageService);
+  themeService = inject(ThemeService);
 
   navLabels = {
     DE: {
@@ -18,6 +20,8 @@ export class NavbarComponent {
       demo: 'Live-Demo',
       contact: 'Kontakt',
       badge: 'Kiel | B2B & Public Sector',
+      themeLight: ' 🔆',
+      themeDark: ' 🌙 ',
     },
 
     EN: {
@@ -26,6 +30,8 @@ export class NavbarComponent {
       demo: 'Live Demo',
       contact: 'Contact',
       badge: 'Kiel | B2B & Public Sector',
+      themeLight: ' 🔆 ',
+      themeDark: ' 🌙 ',
     },
   };
 }
