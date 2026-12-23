@@ -30,6 +30,24 @@
     <div class="navbar__actions">
       <button
         type="button"
+        class="theme-toggle"
+        (click)="themeService.toggle()"
+        [attr.aria-pressed]="themeService.theme() === 'dark'"
+        [attr.aria-label]="
+          themeService.theme() === 'dark'
+            ? navLabels[langService.currentLang()].themeLight
+            : navLabels[langService.currentLang()].themeDark
+        "
+      >
+        {{
+          themeService.theme() === "dark"
+            ? navLabels[langService.currentLang()].themeLight
+            : navLabels[langService.currentLang()].themeDark
+        }}
+      </button>
+
+      <button
+        type="button"
         class="lang-toggle"
         (click)="langService.toggleLang()"
         aria-label="Switch language between English and German"

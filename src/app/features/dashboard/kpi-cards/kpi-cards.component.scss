@@ -13,7 +13,7 @@
     h1 {
       font-size: 2.25rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--text-primary);
       letter-spacing: -0.03em;
       margin: 0.5rem 0 0.85rem;
       line-height: 1.15;
@@ -21,7 +21,7 @@
 
     p {
       font-size: 1.05rem;
-      color: #475569;
+      color: var(--text-secondary);
       line-height: 1.6;
       margin: 0;
     }
@@ -32,8 +32,8 @@
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.08em;
-    color: #2563eb;
-    background: #eff6ff;
+    color: var(--badge-info-text);
+    background: var(--badge-info-bg);
     padding: 0.35rem 0.75rem;
     border-radius: 999px;
   }
@@ -46,11 +46,11 @@
 }
 
 .kpi-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
   border-radius: 12px;
   padding: 1.5rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: var(--shadow-card);
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease,
@@ -58,8 +58,8 @@
 
   &:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
-    border-color: #bfdbfe;
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--accent-primary);
   }
 
   &__top {
@@ -73,15 +73,15 @@
   &__value {
     font-size: 2rem;
     font-weight: 800;
-    color: #0f172a;
+    color: var(--text-primary);
     letter-spacing: -0.03em;
   }
 
   &__badge {
     font-size: 0.72rem;
     font-weight: 600;
-    color: #047857;
-    background: #ecfdf5;
+    color: var(--badge-success-text);
+    background: var(--badge-success-bg);
     padding: 0.25rem 0.6rem;
     border-radius: 999px;
     white-space: nowrap;
@@ -90,13 +90,13 @@
   &__label {
     font-size: 1.05rem;
     font-weight: 700;
-    color: #1e293b;
+    color: var(--text-primary);
     margin: 0 0 0.4rem;
   }
 
   &__detail {
     font-size: 0.88rem;
-    color: #64748b;
+    color: var(--text-muted);
     line-height: 1.5;
     margin: 0;
   }
