@@ -51,8 +51,11 @@ src/app/
         └── navbar/
 
 ```
+
 # 1. Running Locally
-## Clone the repository: 
+
+## Clone the repository:
+
 ```
 git clone [https://github.com/JacMattisen/mattisen-ai-hub.git](https://github.com/JacMattisen/mattisen-ai-hub.git)
 
@@ -60,24 +63,25 @@ cd mattisen-ai-hub
 ```
 
 # 2. Install dependencies:
+
 ```
 npm install
 ```
 
 # 3. Start the development server:
- ```
+
+```
 ng serve
 ```
+
 Open http://localhost:4200/ in your browser.
 
 # Why I Built This Project
- As a Software Eng. / IT student based in Kiel, Germany, I started this project to deepen my hands-on skills in modern Angular and TypeScript while practicing agile team workflows (Kanban task breakdown, semantic commits, and code reviews via Pull Requests).
 
- <img width="1580" height="896" alt="Captura de tela 2026-12-14 204836" src="https://github.com/user-attachments/assets/e37bb10f-e56b-444b-accc-c260a622d5dc" />
+As a Software Eng. / IT student based in Kiel, Germany, I started this project to deepen my hands-on skills in modern Angular and TypeScript while practicing agile team workflows (Kanban task breakdown, semantic commits, and code reviews via Pull Requests).
 
+ <img width="1580" height="896" alt="Mattisen AI Hub dashboard screenshot" src="https://github.com/user-attachments/assets/e37bb10f-e56b-444b-accc-c260a622d5dc" />
 
 # Author
+
 Jacqueline Mattisen
-
-
-

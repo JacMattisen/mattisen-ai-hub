@@ -33,9 +33,32 @@
     },
     "public_sector": {
       "id": "public_sector",
+      "title": {
+        "DE": "Kommunen & Behörden",
+        "EN": "Municipalities & Public Sector"
+      },
       "message": {
         "DE": "Für Behörden führen wir Bürgerinnen und Bürger strukturiert durch Anliegen wie Wohnsitzanmeldung oder Terminbuchung.",
         "EN": "For public agencies, we guide citizens step by step through requests such as address registration or appointments."
+      },
+      "keywords": {
+        "DE": [
+          "kommunen",
+          "kommune",
+          "behörde",
+          "behörden",
+          "bürgerservice",
+          "termin",
+          "amt"
+        ],
+        "EN": [
+          "municipality",
+          "municipalities",
+          "public sector",
+          "government",
+          "agency",
+          "appointment"
+        ]
       },
       "options": [
         {
@@ -56,9 +79,31 @@
     },
     "anmeldung_flow": {
       "id": "anmeldung_flow",
+      "title": {
+        "DE": "Wohnsitzanmeldung",
+        "EN": "Address registration"
+      },
       "message": {
         "DE": "Für die Wohnsitzanmeldung werden in der Regel Ausweisdokumente, Mietvertrag / Wohnungsgeberbestätigung und ein Termin benötigt.",
         "EN": "Address registration typically requires ID documents, proof of residence (Wohnungsgeberbestätigung), and an appointment."
+      },
+      "keywords": {
+        "DE": [
+          "umzug",
+          "ummelden",
+          "anmeldung",
+          "wohnsitz",
+          "adresse",
+          "wohnungsgeberbestätigung"
+        ],
+        "EN": [
+          "move",
+          "moving",
+          "address",
+          "registration",
+          "anmeldung",
+          "relocation"
+        ]
       },
       "options": [
         {
@@ -72,9 +117,33 @@
     },
     "enterprise_it": {
       "id": "enterprise_it",
+      "title": {
+        "DE": "Unternehmen & IT-Support",
+        "EN": "Enterprises & IT Support"
+      },
       "message": {
         "DE": "Im B2B-Umfeld lösen wir wiederkehrende 1st-Level-Fragen zu VPN, Zugängen, Onboarding und internen Richtlinien.",
         "EN": "In B2B environments, we resolve recurring 1st-level questions around VPN, access requests, onboarding, and policies."
+      },
+      "keywords": {
+        "DE": [
+          "unternehmen",
+          "b2b",
+          "it-support",
+          "support",
+          "onboarding",
+          "zugang",
+          "richtlinien"
+        ],
+        "EN": [
+          "enterprise",
+          "b2b",
+          "it support",
+          "support",
+          "onboarding",
+          "access",
+          "policies"
+        ]
       },
       "options": [
         {
@@ -95,9 +164,17 @@
     },
     "vpn_check": {
       "id": "vpn_check",
+      "title": {
+        "DE": "VPN-Verbindungsproblem",
+        "EN": "VPN connection issue"
+      },
       "message": {
         "DE": "Tipp 1: Prüfen Sie Ihre stabile Internetverbindung und 2FA-Freigabe. Falls das Problem bleibt, wird ein Ticket mit Gerätedaten vorbereitet.",
         "EN": "Tip 1: Check your internet connection and 2FA approval. If it persists, a ticket draft with context is prepared."
+      },
+      "keywords": {
+        "DE": ["vpn", "verbindung", "2fa", "login", "passwort", "ticket"],
+        "EN": ["vpn", "connection", "2fa", "login", "password", "ticket"]
       },
       "options": [
         {
@@ -111,9 +188,17 @@
     },
     "gdpr_info": {
       "id": "gdpr_info",
+      "title": {
+        "DE": "Datenschutz & DSGVO",
+        "EN": "Privacy & GDPR"
+      },
       "message": {
         "DE": "Alle Workflows sind auf Datenminimierung, transparente Nachvollziehbarkeit und Hosting in zertifizierten Rechenzentren ausgelegt.",
         "EN": "All workflows are designed around data minimization, clear traceability, and hosting in certified data centers."
+      },
+      "keywords": {
+        "DE": ["datenschutz", "dsgvo", "sicherheit", "daten", "hosting"],
+        "EN": ["privacy", "gdpr", "security", "data", "hosting"]
       },
       "options": [
         {
